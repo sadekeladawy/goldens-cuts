@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Stylized Luxury Golden Scissors -->
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M38,72 C32.5,72 28,67.5 28,62 C28,56.5 32.5,52 38,52 C41.8,52 45.1,54.1 46.8,57.2 L54,54 L46.8,50.8 C45.1,53.9 41.8,56 38,56 C32.5,56 28,51.5 28,46 C28,40.5 32.5,36 38,36 C43.5,36 48,40.5 48,46 C48,47.8 47.5,49.5 46.6,50.9 L54,54 L78,38 C79.5,37 81.5,37.5 82.5,39.0 C83.5,40.5 83,42.5 81.5,43.5 L59,54 L81.5,64.5 C83,65.5 83.5,67.5 82.5,69.0 C81.5,70.5 79.5,71.0 78,70 L54,54 L46.6,57.1 C47.5,58.5 48,60.2 48,62 C48,67.5 43.5,72 38,72 Z" />
+        
+    <!-- Stylized Crown Accent on Top -->
+    <path
+        android:fillColor="#DFBA5B"
+        android:pathData="M44,24 L48,28 L54,23 L60,28 L64,24 L61,32 L47,32 Z" />
+
+    <!-- Supporting luxury circle -->
+    <path
+        android:strokeColor="#55D4AF37"
+        android:strokeWidth="1.5"
+        android:pathData="M54,12 A42,42 0 1,1 54,96 A42,42 0 1,1 54,12 Z" />
+</vector>
